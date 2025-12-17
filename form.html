@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <title>Form & PHP</title>
+</head>
+<!-- ================================
+         SIGN UP FORM (FOR REGISTER)
+         دي الفورم اللي بتفتح لما المستخدم
+         يحب يعمل حساب جديد
+    =================================== -->
+    <div class="container" id="signUp" style="display: none;">
+        <!-- عنوان الفورم -->
+        <h1 class="form-title animate-float">Register</h1>
+
+        <!-- بداية الفورم الخاصة بالتسجيل -->
+        <form action="" method="post">
+
+            <!-- إدخال الاسم الأول -->
+            <div class="input-group">
+                <i class="fas fa-user"></i> <!-- أيقونة المستخدم -->
+                <input type="text" name="fname" id="fname" placeholder="first name" required>
+                <label for="fname">first name</label>
+            </div>
+
+            <!-- إدخال الاسم الأخير -->
+            <div class="input-group">
+                <i class="fas fa-user"></i>
+                <input type="text" name="lname" id="lname" placeholder="last name" required>
+                <label for="lname">last name</label>
+            </div>
+
+            <!-- إدخال الإيميل -->
+            <div class="input-group">
+                <i class="fas fa-envelope"></i>
+                <input type="email" name="email" id="email" placeholder="Email" required>
+                <label for="email">Email</label>
+            </div>
+
+            <!-- إدخال الباسورد -->
+            <div class="input-group">
+                <i class="fas fa-lock"></i>
+                <input type="password" name="password" id="password" placeholder="password" required>
+                <label for="password">password</label>
+            </div>
+
+            <!-- زرار التسجيل -->
+            <input type="submit" class="btn" value="sign up" name="signup">
+
+            <!-- أيقونات تسجيل الدخول بالسوشيال -->
+            <div class="icons">
+                
+                <i class="fab fa-google"> </i>
+                <i class="fab fa-facebook"></i>
+            </div>
+
+            <!-- رابط للتحويل إلى تسجيل الدخول -->
+            <div class="links">
+                <p>Already have an account?</p>
+                <button id="signInButton">Sign In</button>
+                <!-- الزرار ده بيظهر صفحة الـ Sign In ويخفي Sign Up -->
+            </div>
+
+        </form>
+    </div>
+
+    <!-- ================================
+         SIGN IN FORM (FOR LOGIN)
+         دي الصفحة الأساسية اللي بتكون ظاهرة
+         وبتسمح للمستخدم يسجل دخوله
+    =================================== -->
+    <div class="container" id="signIn">
+        <!-- عنوان الفورم -->
+        <h1 class="form-title">Sign In</h1>
+
+        <!-- بداية فورم تسجيل الدخول -->
+        <form action="" method="post">
+
+            <!-- إدخال الإيميل -->
+            <div class="input-group">
+                <i class="fas fa-envelope"></i>
+                <input type="email" name="email" id="email" placeholder="Email" required>
+                <label for="email">Email</label>
+            </div>
+
+            <!-- إدخال الباسورد -->
+            <div class="input-group">
+                <i class="fas fa-lock"></i>
+                <input type="password" name="password" id="password" placeholder="Password" required>
+                <label for="password">Password</label>
+            </div>
+
+            <!-- رابط استرجاع الباسورد -->
+            <p class="recover-links">
+                <a href="#">recover password</a>
+            </p>
+
+            <!-- زرار تسجيل الدخول -->
+            <input type="submit" class="btn" value="sign in" name="signin">
+
+            <!-- تسجيل الدخول بالسوشيال -->
+            <div class="icons">
+                <i class="fab fa-google"></i>
+                <i class="fab fa-facebook"></i>
+            </div>
+
+            <!-- رابط للتحويل إلى إنشاء حساب -->
+            <div class="links">
+                <p>Don't have an account yet?</p>
+                <button id="signUpButton">Sign Up</button>
+                <!-- الزرار ده بيظهر صفحة التسجيل ويخفي تسجيل الدخول -->
+            </div>
+
+        </form>
+    </div>
+
+    <!-- كود الجافاسكربت اللي هيبدّل بين الصفحتين -->
+    <script src="js/script.js"></script>
+
+</body>

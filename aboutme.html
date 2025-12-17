@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Personal Profile</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- مكتبة Animate.css لإضافة تأثيرات جاهزة للحركة -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  
+<!-- مكتبة Font Awesome لأيقونات الشبكات الاجتماعية -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+<style>
+  body{
+    background: linear-gradient(135deg, #f5f5dc 0%, #f5e6d3 100%);
+  }
+  .back-button {
+  position: fixed;
+  bottom: 30px;
+  left: 30px;
+  z-index: 1000;
+  background: linear-gradient(135deg, #7c4b2f, #8b5e3c);
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  box-shadow: 0 6px 20px rgba(59, 31, 31, 0.25);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.back-button:hover {
+  transform: translateY(-5px) scale(1.1);
+  box-shadow: 0 10px 25px rgba(59, 31, 31, 0.35);
+  background: linear-gradient(135deg, #8b5e3c, #D4AF37);
+}
+
+.back-button:active {
+  transform: translateY(-2px) scale(1.05);
+}
+
+.back-button::after {
+  content: "رجوع";
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(59, 31, 31, 0.9);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  white-space: nowrap;
+}
+
+.back-button:hover::after {
+  opacity: 1;
+}
+
+/* === تحسينات للجوال === */
+@media (max-width: 768px) {
+  .back-button {
+    bottom: 20px;
+    left: 20px;
+    width: 45px;
+    height: 45px;
+    font-size: 1.1rem;
+  }
+}
+</style>
+<body class="bg-orange-200 text-[#3a1f0b]">
+  <!-- زر الرجوع الثابت -->
+<a href="#" id="backButton" class="back-button animate__animated animate__fadeInLeft animate__delay-1s" onclick="goBack()">
+  <i class="fas fa-arrow-left"></i>
+</a>
+
+<!-- ====== Main Container ====== -->
+<div class="max-w-5xl mx-auto p-6"> 
+<!-- max-w-5xl → أقصى عرض 1024px
+
+mx-auto → يوسّط العنصر في النص
+
+p-6 → مسافات داخلية 24px -->
+
+  <!-- ====== Profile Card ====== -->
+  <div class="bg-[#f5efe6] shadow-2xl rounded-3xl p-10 flex flex-col md:flex-row gap-10 items-center md:items-start">
+<!-- flex → يخلي العناصر داخل div مرنة (Flexbox)
+flex-col → ترتيب العناصر عمودي
+md:flex-row → على الشاشات المتوسطة فأكبر يتحول أفقي
+gap-10 → مساحة بين العناصر 40px
+items-center → محاذاة عمودية في النص
+md:items-start → على الشاشات الكبيرة المحاذاة تبقى من أعلى -->
+
+    <!-- ====== Left Section: Photo + Basic Info ====== -->
+    <div class="flex flex-col items-center md:w-1/3">
+        <!-- md:w-1/3 → عند الشاشات المتوسطة فأكبر (md)، العنصر ياخد ثلث العرض (1/3). -->
+        <img src="hup/image/5877654425684347649_121.jpg" class="w-48 h-48 rounded-full object-cover shadow-lg" />
+        <!-- object-cover → يخلي الصورة تتملّى العنصر بالكامل مع الحفاظ على نسبتها، وممكن جزء منها يتقصّ لو المربّع أصغر. -->
+      <h1 class="text-3xl font-bold mt-6">Donia Mohamed</h1>
+      <!-- اسم بخط كبير وثقيل مع مسافة فوقه -->
+      <div class="bg-[#e8dfd3] p-4 rounded-xl shadow-sm">
+
+          <p class="text-lg text-gray-600">Front-End Developer</p>
+      </div>
+      <!-- وصف الوظيفة بلون رمادي متوسط -->
+
+      <div class="flex gap-4 mt-4">
+        <a href="https://www.instagram.com/donia_mohame22?igsh=YWZvcjgwdnJwdWJz&utm_source=qr" class="text-orange-900 font-semibold hover:underline">Instagram</a>
+        <a href="https://www.facebook.com/share/19vt9UHPCK/?mibextid=wwXIfr" class="text-orange-900 font-semibold hover:underline">Facebook</a>
+      </div>
+      <!-- روابط اجتماعية، تباعد بينهم، لون ونص ثقيل، underline عند hover -->
+    </div>
+
+    <!-- ====== Right Section: Details ====== -->
+    <div class="md:w-2/3 space-y-8">
+      <!-- Flex عمودي تلقائي، مسافة بين الأقسام -->
+      <!-- md:w-2/3 → على الشاشات المتوسطة فأكبر، العنصر ياخد ثلثين العرض (2/3).
+      space-y-8 → مسافة عمودية بين كل عنصر والتاني مقدارها 32px. -->
+
+      <!-- About Section -->
+      <section>
+        <h2 class="text-2xl font-bold mb-3 border-l-4 border-orange-900 pl-3">About Me</h2>
+        <!-- border-l-4 → يعمل حدّ (border) من جهة اليسار بس، سُمكه 4px. -->
+        <p class="text-gray-700 leading-relaxed">
+            <!-- leading-relaxed → يخلي المسافة بين أسطر النص واسعة شوية عشان يكون مقروء ومريح للعين. -->
+          I am a passionate front-end developer who loves building beautiful and responsive user interfaces using modern web technologies.
+        </p>
+      </section>
+
+      <!-- Skills Section -->
+      <section>
+        <h2 class="text-2xl font-bold mb-3 border-l-4 border-orange-900 pl-3 ">Skills</h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 text-gray-800">
+          <!-- شبكة عرض المهارات: عمودين على الشاشات الصغيرة، ثلاثة على الكبيرة -->
+          <span class="bg-[#4b2e19] px-4 py-2 rounded-xl font-medium text-center text-orange-200">HTML</span>
+          <span class="bg-[#4b2e19] px-4 py-2 rounded-xl font-medium text-center text-orange-200">CSS</span>
+          <span class="bg-[#4b2e19] px-4 py-2 rounded-xl font-medium text-center text-orange-200">JavaScript</span>
+          <span class="bg-[#4b2e19] px-4 py-2 rounded-xl font-medium text-center text-orange-200">Tailwind CSS</span>
+          <span class="bg-[#4b2e19] px-4 py-2 rounded-xl font-medium text-center text-orange-200">python</span>
+          <span class="bg-[#4b2e19] px-4 py-2 rounded-xl font-medium text-center text-orange-200">c++</span>
+          <!-- كل مهارة: خلفية داكنة، padding داخلية، زوايا مستديرة، نص متوسط الحجم وبلون فاتح، مركز النص -->
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section>
+        <h2 class="text-2xl font-bold mb-3 border-l-4 border-orange-900 pl-3">Experience</h2>
+        <div class="space-y-4">
+          <div class="bg-[#e8dfd3] p-4 rounded-xl shadow-sm">
+            <h3 class="text-xl font-semibold">Front-End Developer </h3>
+            <p class="text-gray-600 text-sm">2025 - Present</p>
+            <p class="text-gray-700 mt-2">Building responsive UI, handling animations, optimizing performance.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section>
+          <h2 class="text-2xl font-bold mb-3 border-l-4 border-orange-900 pl-3">Contact</h2>
+        <div class="bg-[#e8dfd3] p-4 rounded-xl shadow-sm">
+
+            <p class="text-gray-700"><strong>Email:</strong> dandonamohamed222@gmail.com</p>
+            <p class="text-gray-700"><strong>Phone:</strong> +20 100 424 5743</p>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</div>
+<script>
+  // وظيفة الرجوع للصفحة السابقة
+function goBack() {
+  event.preventDefault();
+  window.history.back();
+}
+</script>
+</body>
+</html>

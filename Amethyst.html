@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Product Page</title>
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+/* ==== Animations ==== */
+
+/* Fade-in: ظهور العنصر تدريجيًا من الأسفل */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.fade-in { animation: fadeIn 1s ease-out forwards; }
+
+/* Floating: حركة خفيفة لأعلى وأسفل بشكل مستمر */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.float { animation: float 3s ease-in-out infinite; }
+
+/* Soft glow: توهج خفيف متغير حول العنصر */
+@keyframes softGlow {
+  0%, 100% { box-shadow: 0 0 6px rgba(90, 60, 30, 0.3); }
+  50% { box-shadow: 0 0 18px rgba(90, 60, 30, 0.6); }
+}
+.glow { animation: softGlow 2.5s infinite; }
+</style>
+</head>
+
+<body class="bg-[#efe7dd] text-[#3a1f0b] p-10 font-sans">
+<!-- 
+bg-[#efe7dd] → خلفية بيج فاتح
+text-[#3a1f0b] → لون النص بني غامق
+p-10 → padding حول الصفحة
+font-sans → خط عام sans-serif
+-->
+
+<!-- ====== Title ====== -->
+<h1 class="text-5xl font-bold text-center mb-12 pb-4 border-b-4 border-[#6d4c33] fade-in">
+  Amethyst Crystal
+</h1>
+<!-- 
+text-5xl → حجم العنوان
+font-bold → سمك الخط ثقيل
+text-center → توسيط النص
+mb-12 → مسافة تحت العنوان
+pb-4 → padding داخلي أسفل العنوان
+border-b-4 → خط سفلي سميك
+border-[#6d4c33] → لون الخط السفلي بني غامق
+fade-in → ظهور تدريجي للعنوان
+-->
+
+<div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-start fade-in" style="animation-delay: .3s">
+<!-- 
+max-w-5xl → أقصى عرض للحاوية
+mx-auto → توسيط الحاوية أفقياً
+grid → استخدام شبكة Grid
+md:grid-cols-2 → عمودين على الشاشات المتوسطة فأكبر
+gap-12 → مسافة بين العناصر
+items-start → محاذاة العناصر من الأعلى
+fade-in + animation-delay → ظهور تدريجي متأخر
+-->
+
+  <!-- ====== Image Section ====== -->
+  <div class="flex justify-center">
+    <img src="image/1.jpg"
+         alt="Amethyst"
+         class="w-full max-w-sm rounded-3xl shadow-2xl glow float">
+  </div>
+  <!-- 
+flex justify-center → توسيط الصورة أفقياً
+w-full max-w-sm → عرض الصورة بحد أقصى
+rounded-3xl → زوايا مستديرة جدًا
+shadow-2xl → ظل قوي حول الصورة
+glow → توهج خفيف متغير
+float → حركة خفيفة لأعلى وأسفل
+-->
+
+  <!-- ====== Info Section ====== -->
+  <div class="space-y-6">
+    <!-- كل كارت معلومات -->
+    <div class="p-5 bg-[#f6f0e6] border-l-4 border-[#6d4c33] rounded-xl shadow fade-in" style="animation-delay:.4s">
+      <strong class="text-xl">Description:</strong>
+      <p class="mt-2 leading-relaxed text-[#4b2e19]">
+        Amethyst is a luxurious purple gemstone formed inside volcanic rocks. Its color ranges from lilac to deep violet and is admired for both beauty and spiritual energy.
+      </p>
+    </div>
+    <!-- 
+p-5 → padding داخلي
+bg-[#f6f0e6] → خلفية بيج فاتح للكارت
+border-l-4 → خط أيسر سميك
+border-[#6d4c33] → لون الخط بني
+rounded-xl → زوايا الكارت مستديرة
+shadow → ظل خفيف
+fade-in → ظهور تدريجي
+-->
+
+    <div class="p-5 bg-[#f6f0e6] border-l-4 border-[#6d4c33] rounded-xl shadow fade-in" style="animation-delay:.5s">
+      <strong class="text-xl">Scientific Name:</strong>
+      <p class="mt-2 text-[#4b2e19]">Quartz (SiO₂)</p>
+    </div>
+
+    <div class="p-5 bg-[#f6f0e6] border-l-4 border-[#6d4c33] rounded-xl shadow fade-in" style="animation-delay:.6s">
+      <strong class="text-xl">Origin & Source:</strong>
+      <p class="mt-2 text-[#4b2e19]">Brazil, Uruguay, Zambia, Russia — formed inside geodes in volcanic formations.</p>
+    </div>
+
+    <div class="p-5 bg-[#f6f0e6] border-l-4 border-[#6d4c33] rounded-xl shadow fade-in" style="animation-delay:.7s">
+      <strong class="text-xl">Physical Properties:</strong>
+      <p class="mt-2 text-[#4b2e19]">Hardness 7 • Hexagonal crystals • Vitreous shine • Transparent to translucent.</p>
+    </div>
+
+    <div class="p-5 bg-[#f6f0e6] border-l-4 border-[#6d4c33] rounded-xl shadow fade-in" style="animation-delay:.8s">
+      <strong class="text-xl">Uses:</strong>
+      <p class="mt-2 text-[#4b2e19]">Jewelry, home décor geodes, carved ornaments, energy healing.</p>
+    </div>
+
+    <div class="p-5 bg-[#f6f0e6] border-l-4 border-[#6d4c33] rounded-xl shadow fade-in" style="animation-delay:.9s">
+      <strong class="text-xl">Healing Energy:</strong>
+      <p class="mt-2 text-[#4b2e19]">Promotes calmness, spiritual clarity, and emotional balance.</p>
+    </div>
+
+    <!-- ====== Price Tag ====== -->
+    <p class="text-4xl font-extrabold text-center mt-8 p-4 rounded-xl bg-[#d6c7b4] text-[#3a1f0b] shadow-lg fade-in" style="animation-delay:1s">
+      $90
+    </p>
+    <!-- 
+text-4xl → حجم النص كبير
+font-extrabold → خط ثقيل جدًا
+text-center → توسيط السعر
+mt-8 p-4 → مسافات داخلية وخارجية
+rounded-xl → زوايا مستديرة
+bg-[#d6c7b4] → خلفية بيج فاتح
+text-[#3a1f0b] → لون النص بني غامق
+shadow-lg → ظل واضح
+fade-in → ظهور تدريجي
+-->
+  </div>
+</div>
+
+</body>
+</html>

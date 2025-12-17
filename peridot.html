@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peridot</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  /* Fade-in animation */
+  @keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  .fade-in { animation: fadeIn 1s ease-out forwards; }
+
+  /* Floating animation */
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  .float { animation: float 3s ease-in-out infinite; }
+
+  /* Soft glow */
+  @keyframes softGlow {
+    0%, 100% { box-shadow: 0 0 6px rgba(90, 60, 30, 0.3); }
+    50% { box-shadow: 0 0 18px rgba(90, 60, 30, 0.6); }
+  }
+  .glow { animation: softGlow 2.5s infinite; }
+</style>
+</head>
+<body class="bg-[#efe7dd] text-[#3a1f0b] p-10 font-sans">
+
+<!-- Title -->
+<h1 class="text-5xl font-bold text-center mb-12 pb-4 border-b-4 border-[#6d4c33] text-[#3a1f0b] fade-in">
+Peridot
+</h1>
+
+<div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-start fade-in" style="animation-delay: .3s">
+
+  <!-- Image Section -->
+  <div class="flex justify-center">
+    <img src="image/14.jpg"
+         alt="Peridot"
+         class="w-full max-w-sm rounded-3xl shadow-2xl glow float">
+  </div>
+
+  <!-- Info Section -->
+  <div class="space-y-6">
+
+    <div class="p-5 bg-[#f6f0e6] border-l-4 border-[#6d4c33] rounded-xl shadow fade-in" style="animation-delay:.4s">
+      <strong class="text-xl">Description:</strong>
+      <p class="mt-2 leading-relaxed text-[#4b2e19]">
+        Peridot (olivine) is an olive-green gem that forms in the mantle and appears in basaltic lava and some meteorites. Valued for its clarity and vibrant green color.
+      </p>
+    </div>
+
+    <div class="p-5 bg-[#f6f0e6] border-l-4 border-[#6d4c33] rounded-xl shadow fade-in" style="animation-delay:.5s">
+      <strong class="text-xl">Scientific Name:</strong>
+      <p class="mt-2 text-[#4b2e19]">Olivine ((Mg,Fe)₂SiO₄)</p>
+    </div>
+
+    <div class="p-5 bg-[#f6f0e6] border-l-4 border-[#6d4c33] rounded-xl shadow fade-in" style="animation-delay:.6s">
+      <strong class="text-xl">Origin & Source:</strong>
+      <p class="mt-2 text-[#4b2e19]">Found in Myanmar, USA (Arizona), China, and Pakistan. Often occurs in volcanic rocks and meteorites.</p>
+    </div>
+
+    <div class="p-5 bg-[#f6f0e6] border-l-4 border-[#6d4c33] rounded-xl shadow fade-in" style="animation-delay:.7s">
+      <strong class="text-xl">Physical Properties:</strong>
+      <p class="mt-2 text-[#4b2e19]">Hardness 6.5–7 on Mohs scale, transparent to translucent, orthorhombic crystal system, vitreous luster.</p>
+    </div>
+
+    <div class="p-5 bg-[#f6f0e6] border-l-4 border-[#6d4c33] rounded-xl shadow fade-in" style="animation-delay:.8s">
+      <strong class="text-xl">Uses:</strong>
+      <p class="mt-2 text-[#4b2e19]">Jewelry (rings, earrings, pendants), decorative carvings, and collector gems.</p>
+    </div>
+
+    <div class="p-5 bg-[#f6f0e6] border-l-4 border-[#6d4c33] rounded-xl shadow fade-in" style="animation-delay:.9s">
+      <strong class="text-xl">Healing & Energy:</strong>
+      <p class="mt-2 text-[#4b2e19]">Believed to promote prosperity, growth, emotional balance, and protection from negativity.</p>
+    </div>
+
+    <p class="text-4xl font-extrabold text-center mt-8 p-4 rounded-xl bg-[#d6c7b4] text-[#3a1f0b] shadow-lg fade-in" style="animation-delay:1s">
+      $123
+    </p>
+
+  </div>
+</div>
+
+</body>
+</html>

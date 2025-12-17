@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styleindex.css">
+  <title>About Crystals | Premium Experience</title>
+</head>
+
+<body class="relative overflow-x-hidden">
+
+  <!-- زر الرجوع -->
+  <a href="#" id="backButton" class="back-button animate__animated animate__fadeInLeft animate__delay-1s" onclick="goBack()">
+    <i class="fas fa-arrow-left"></i>
+  </a>
+
+  <!-- بقع الضوء -->
+  <div class="light-spot" style="top: 15%; left: 8%;"></div>
+  <div class="light-spot" style="top: 55%; right: 10%; animation-delay: 1s;"></div>
+
+  <!-- الهيدر -->
+  <header class="sticky top-0 z-50 glass border-b border-[#E8D5C9] shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-col md:flex-row justify-between items-center">
+      
+      <!-- الشعار -->
+      <div class="flex items-center mb-3 md:mb-0 group">
+          <h1 class="text-3xl font-bold playfair-font animate-float text-gradient">
+           Crystals
+          </h1>
+      </div>
+      <!-- القائمة -->
+      <nav class="flex flex-wrap justify-center gap-4 text-base mt-2 md:mt-0">
+        <!-- x → صف مرن — flex-wrap → لفّ العناصر — justify-center → توسيط أفقي — gap-4 → فراغ متوسط — text-base → نص عادي — mt-2 → هامش صغير — md:mt-0 → إلغاء الهامش كبيرًا -->
+        <a href="#" class="nav-link hover:text-[#8b5e3c]">
+          <i class="fas fa-home mr-2"></i>Home
+        </a>
+      
+        <a href="crystals.html" class="nav-link hover:text-[#8b5e3c]">
+          <i class="fas fa-gem mr-2"></i>Crystals
+        </a>
+      
+        <a href="about.html" class="nav-link hover:text-[#8b5e3c]">
+          <i class="fas fa-info-circle mr-2"></i>About
+        </a>
+      
+        <a href="aboutme.html" class="nav-link hover:text-[#8b5e3c]">
+          <i class="fas fa-user mr-2"></i>About Me
+        </a>
+      
+        <a href="Gallery.html" class="nav-link hover:text-[#8b5e3c]">
+          <i class="fas fa-images mr-2"></i>Gallery
+        </a>
+      </nav>
+      <!-- زر الطاقة -->
+      <button type="button" class="hidden md:flex glass px-4 py-2 rounded-full items-center gap-2 text-base text-[#3a1f1f] hover:text-[#8b5e3c] transition-all duration-300 hover:shadow-md border border-[#E8D5C4] mt-2 md:mt-0">
+        <svg class="animate-spin h-4 w-4" viewBox="0 0 24 24" fill="none">
+          <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+          <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+        </svg>
+        <span class="font-medium">Energy</span>
+      </button>
+    </div>
+  </header>
+
+  <section
+  class="min-h-[85vh] flex flex-col justify-center items-center text-center relative overflow-hidden px-4 bg-cover bg-center bg-no-repeat"
+  style="background-image: url(hup/image/999.jpg);">
+
+  <!-- الـ overlay الشفاف -->
+  <div class="absolute inset-0 bg-[#ffffff]/90"></div>
+  <!-- تقدرِ تزودي أو تقللي 40 عشان الشفافية -->
+
+  <!-- العنوان -->
+  <h1 class="relative text-7xl font-black playfair-font leading-tight mb-6">
+    <span class="bg-clip-text text-transparent animate-gradient bg-gradient-to-r from-[#3a1f1f] via-[#7c4b2f] to-[#8b5e3c]">
+      CRYSTAL
+    </span>
+    <br>
+    <span class="bg-clip-text text-transparent animate-gradient bg-gradient-to-r from-[#8b5e3c] via-[#7c4b2f] to-[#3a1f1f]" style="animation-delay: 0.5s;">
+      ESSENCE
+    </span>
+  </h1>
+
+  <!-- الوصف -->
+  <p class="relative text-xl max-w-2xl font-light text-[#3a1f1f] mt-4 leading-relaxed animate__animated animate__fadeInUp animate__delay-1s">
+    Each crystal is a <span class="font-semibold text-[#8b5e3c]">masterpiece of nature</span>, radiating pure energy that brings serenity and balance.
+  </p>
+
+</section>
+
+  <!-- قسم التعريف -->
+  <section class="px-4 py-12">
+    <div class="max-w-4xl mx-auto relative">
+      <div class="glass p-8 rounded-2xl text-center relative z-10 border border-[#E8D5C4]/50">
+        <h2 class="text-4xl font-bold mb-6 playfair-font text-[#3a1f1f]">
+          The Essence of <span class="text-[#8b5e3c]">Crystals</span>
+        </h2>
+        <p class="text-lg leading-relaxed text-[#5b3d2e]">
+          Crystals are Earth's natural treasures, each carrying unique vibrational energies and ancient geological wisdom. They serve as conduits for balancing energy and enhancing mindfulness.
+        </p>
+        
+        <!-- أيقونات -->
+        <div class="flex flex-wrap justify-center gap-8 mt-8">
+          <div class="text-center group icon-group">
+            <div class="w-14 h-14 mx-auto mb-3 rounded-full bg-gradient-to-br from-[#F5E6D3] to-[#E8D5C4] flex items-center justify-center text-xl text-[#3a1f1f] group-hover:text-[#8b5e3c] transition-colors duration-300">
+              <i class="fas fa-mountain"></i>
+            </div>
+            <p class="font-medium text-base">Earth's Wisdom</p>
+          </div>
+          <div class="text-center group icon-group">
+            <div class="w-14 h-14 mx-auto mb-3 rounded-full bg-gradient-to-br from-[#F5E6D3] to-[#E8D5C4] flex items-center justify-center text-xl text-[#3a1f1f] group-hover:text-[#8b5e3c] transition-colors duration-300">
+              <i class="fas fa-heart"></i>
+            </div>
+            <p class="font-medium text-base">Healing Energy</p>
+          </div>
+          <div class="text-center group icon-group">
+            <div class="w-14 h-14 mx-auto mb-3 rounded-full bg-gradient-to-br from-[#F5E3D3] to-[#E8D5C4] flex items-center justify-center text-xl text-[#3a1f1f] group-hover:text-[#8b5e3c] transition-colors duration-300">
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="font-medium text-base">Natural Beauty</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- معرض الكريستالات -->
+  <section class="px-4 py-12 bg-gradient-to-b from-[#F9F5F0] to-[#F0E6D6]">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-10">
+        <h2 class="text-4xl font-bold playfair-font text-[#3a1f1f] mb-4">
+          Featured <span class="text-[#8b5e3c]">Crystals</span>
+        </h2>
+        <p class="text-lg text-[#5b3d2e] max-w-2xl mx-auto">
+          Discover our selection of premium crystals with unique properties
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- كارت 1 -->
+        <div class="crystal-card">
+          <div class="relative mb-4">
+            <div class="crystal-img w-full h-56 relative overflow-hidden">
+              <img src="image/4.jpg" alt="Citrine" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+            </div>
+            <div class="absolute -top-2 -right-2 w-10 h-10 rounded-full bg-gradient-to-br from-[#8b5e3c] to-[#D4AF37] flex items-center justify-center text-white text-sm">
+              <i class="fas fa-sun"></i>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-[#3a1f1f] mb-2 group-hover:text-[#8b5e3c] transition-colors">Lapis Lazuli</h3>
+          <p class="text-sm text-[#5b3d2e] mb-3 line-clamp-3">
+            Citrine is yellow-to-golden quartz formed when amethyst or smoky quartz is heat-treated naturally or artificially.
+          </p>
+          <div class="flex items-center text-[#8b5e3c] text-xs">
+            <i class="fas fa-coins mr-2"></i>
+            <span class="font-medium">Abundance & Success</span>
+          </div>
+        </div>
+        
+        <!-- كارت 2 -->
+        <div class="crystal-card">
+          <div class="relative mb-4">
+            <div class="crystal-img w-full h-56 relative overflow-hidden">
+              <img src="image/1010.jpg" alt="Rose Quartz" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+            </div>
+            <div class="absolute -top-2 -right-2 w-10 h-10 rounded-full bg-gradient-to-br from-[#8b5e3c] to-[#D4AF37] flex items-center justify-center text-white text-sm">
+              <i class="fas fa-heart"></i>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-[#3a1f1f] mb-2 group-hover:text-[#8b5e3c] transition-colors">Rose Quartz</h3>
+          <p class="text-sm text-[#5b3d2e] mb-3 line-clamp-3">
+            The stone of unconditional love, opens the heart chakra and encourages self-love.
+          </p>
+          <div class="flex items-center text-[#8b5e3c] text-xs">
+            <i class="fas fa-heartbeat mr-2"></i>
+            <span class="font-medium">Emotional Healing</span>
+          </div>
+        </div>
+
+        <!-- كارت 3 -->
+        <div class="crystal-card">
+          <div class="relative mb-4">
+            <div class="crystal-img w-full h-56 relative overflow-hidden">
+              <img src="image/11.jpg" alt="Citrine" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+            </div>
+            <div class="absolute -top-2 -right-2 w-10 h-10 rounded-full bg-gradient-to-br from-[#8b5e3c] to-[#D4AF37] flex items-center justify-center text-white text-sm">
+              <i class="fas fa-sun"></i>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-[#3a1f1f] mb-2 group-hover:text-[#8b5e3c] transition-colors">Citrine</h3>
+          <p class="text-sm text-[#5b3d2e] mb-3 line-clamp-3">
+            Known as the merchant's stone, attracts wealth and prosperity while dispelling negative energy.
+          </p>
+          <div class="flex items-center text-[#8b5e3c] text-xs">
+            <i class="fas fa-coins mr-2"></i>
+            <span class="font-medium">Abundance & Success</span>
+          </div>
+        </div>
+
+        <!-- كارت 4 -->
+        <div class="crystal-card">
+          <div class="relative mb-4">
+            <div class="crystal-img w-full h-56 relative overflow-hidden">
+              <img src="image/111.jpg" alt="Clear Quartz" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+            </div>
+            <div class="absolute -top-2 -right-2 w-10 h-10 rounded-full bg-gradient-to-br from-[#8b5e3c] to-[#D4AF37] flex items-center justify-center text-white text-sm">
+              <i class="fas fa-brain"></i>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-[#3a1f1f] mb-2 group-hover:text-[#8b5e3c] transition-colors">Clear Quartz</h3>
+          <p class="text-sm text-[#5b3d2e] mb-3 line-clamp-3">
+            The master healer, amplifies energy and thought, enhances spiritual growth.
+          </p>
+          <div class="flex items-center text-[#8b5e3c] text-xs">
+            <i class="fas fa-bolt mr-2"></i>
+            <span class="font-medium">Energy Amplification</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الخط الزمني -->
+  <section class="px-4 py-12 bg-gradient-to-b from-[#3a1f1f] to-[#2a1515] text-white relative overflow-hidden">
+    
+    <div class="absolute inset-0 opacity-5">
+      <div class="absolute top-1/3 left-1/4 w-48 h-48 bg-gradient-to-r from-[#8b5e3c] to-[#D4AF37] rounded-full animate-float"></div>
+    </div>
+
+    <div class="max-w-4xl mx-auto relative z-10">
+      <div class="text-center mb-10">
+        <h2 class="text-4xl font-bold playfair-font mb-4">
+          Crystal <span class="text-[#8b5e3c]">Journey</span>
+        </h2>
+        <p class="text-lg text-[#3a1f1f] max-w-2xl mx-auto">
+          From deep within the Earth to your sacred space
+        </p>
+      </div>
+
+      <div class="space-y-8 relative">
+        
+        <!-- الخط -->
+        <div class="absolute left-6 top-0 bottom-0 w-1 bg-gradient-to-b from-[#8b5e3c] via-[#D4AF37] to-[#8b5e3c]"></div>
+
+        <!-- مرحلة 1 -->
+        <div class="flex items-start ml-12 group cursor-pointer">
+          <div class="absolute -left-3 mt-2 timeline-dot group-hover:scale-110 transition-transform duration-300"></div>
+          <div class="glass p-6 rounded-xl border border-[#8b5e3c]/20 group-hover:border-[#8b5e3c]/40 transition-all duration-300">
+            <div class="flex items-center mb-3">
+              <div class="w-10 h-10 rounded-full bg-gradient-to-r from-[#8b5e3c] to-[#D4AF37] flex items-center justify-center mr-3 text-base">
+                <i class="fas fa-mountain"></i>
+              </div>
+              <h3 class="text-2xl font-bold text-[#8b5e3c]">Formation & Origins</h3>
+            </div>
+            <p class="text-base text-[#3a1f1f] leading-relaxed">
+              Over millions of years, deep within the Earth's crust, extreme conditions give birth to these magnificent crystalline structures.
+            </p>
+          </div>
+        </div>
+
+        <!-- مرحلة 2 -->
+        <div class="flex items-start ml-12 group cursor-pointer">
+          <div class="absolute -left-3 mt-2 timeline-dot group-hover:scale-110 transition-transform duration-300"></div>
+          <div class="glass p-6 rounded-xl border border-[#8b5e3c]/20 group-hover:border-[#8b5e3c]/40 transition-all duration-300">
+            <div class="flex items-center mb-3">
+              <div class="w-10 h-10 rounded-full bg-gradient-to-r from-[#8b5e3c] to-[#D4AF37] flex items-center justify-center mr-3 text-base">
+                <i class="fas fa-bolt"></i>
+              </div>
+              <h3 class="text-2xl font-bold text-[#8b5e3c]">Energy Activation</h3>
+            </div>
+            <p class="text-base text-[#3a1f1f] leading-relaxed">
+              Each crystal carries a distinct vibrational frequency that interacts with human energy fields.
+            </p>
+          </div>
+        </div>
+
+        <!-- مرحلة 3 -->
+        <div class="flex items-start ml-12 group cursor-pointer">
+          <div class="absolute -left-3 mt-2 timeline-dot group-hover:scale-110 transition-transform duration-300"></div>
+          <div class="glass p-6 rounded-xl border border-[#8b5e3c]/20 group-hover:border-[#8b5e3c]/40 transition-all duration-300">
+            <div class="flex items-center mb-3">
+              <div class="w-10 h-10 rounded-full bg-gradient-to-r from-[#8b5e3c] to-[#D4AF37] flex items-center justify-center mr-3 text-base">
+                <i class="fas fa-home"></i>
+              </div>
+              <h3 class="text-2xl font-bold text-[#8b5e3c]">Sacred Integration</h3>
+            </div>
+            <p class="text-base text-[#3a1f1f] leading-relaxed">
+              Carefully selected and ethically sourced, our crystals transform spaces into havens of tranquility.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  
+  <!-- Call to Action -->
+  <section class="px-4 py-12 relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-[#F5E6D3]/20 to-[#E8D5C4]/20"></div>
+    <div class="max-w-3xl mx-auto text-center relative z-10">
+      <div class="glass p-8 rounded-2xl border border-[#E8D5C4] shadow-lg">
+        <h2 class="text-4xl font-bold playfair-font mb-6 text-[#3a1f1f]">
+          Begin Your <span class="text-[#8b5e3c]">Journey</span>
+        </h2>
+        <p class="text-lg text-[#5b3d2e] mb-8 max-w-xl mx-auto leading-relaxed">
+          Select from our exquisite collection of crystals and invite their timeless energy into your life.
+        </p>
+        
+        <a href="crystals.html" class="inline-block">
+          <button class="btn-glow text-white font-bold py-4 px-10 rounded-full text-lg transition-all duration-300 flex items-center gap-3 mx-auto">
+            <i class="fas fa-sparkles text-base"></i>
+            <span>Explore Collection</span>
+            <i class="fas fa-arrow-right text-base group-hover:translate-x-2 transition-transform duration-300"></i>
+          </button>
+        </a>
+        
+        <div class="flex justify-center flex-wrap gap-6 mt-8 text-[#5b3d2e] text-base">
+          <div class="text-center">
+            <div class="text-2xl font-bold text-[#8b5e3c]">100%</div>
+            <div>Natural</div>
+          </div>
+          <div class="text-center">
+            <div class="text-2xl font-bold text-[#8b5e3c]">24/7</div>
+            <div>Energy</div>
+          </div>
+          <div class="text-center">
+            <div class="text-2xl font-bold text-[#8b5e3c]">1000+</div>
+            <div>Souls</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer class="bg-gradient-to-b from-[#2a1515] to-[#1a0d0d] text-[#F5E6D3] py-6 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        
+        <!-- الشعار -->
+        <div class="mb-4 md:mb-0 text-center md:text-left">
+          <h3 class="text-xl font-bold playfair-font">
+            <span class="bg-clip-text text-transparent bg-gradient-to-r from-[#8b5e3c] to-[#D4AF37]">
+              Crystal Essence
+            </span>
+          </h3>
+          <p class="text-xs opacity-80 mt-1">Natural Energy, Timeless Beauty</p>
+        </div>
+
+        <!-- وسائل التواصل -->
+        <div class="flex space-x-3 mb-4 md:mb-0">
+          <a href="https://www.facebook.com/share/14UEGZstzkz/?mibextid=wwXIfr" class="footer-icon hover:text-[#8b5e3c]" aria-label="Facebook">
+            <i class="fab fa-facebook-f text-sm"></i>
+          </a>
+          <a href="#" class="footer-icon hover:text-[#8b5e3c]" aria-label="Twitter">
+            <i class="fab fa-twitter text-sm"></i>
+          </a>
+          <a href="https://www.instagram.com/donia_mohame22?igsh=YWZvcjgwdnJwdWJz&utm_source=qr" class="footer-icon hover:text-[#8b5e3c]" aria-label="Instagram">
+            <i class="fab fa-instagram text-sm"></i>
+          </a>
+          <a href="https://www.pinterest.com/" class="footer-icon hover:text-[#8b5e3c]" aria-label="Pinterest">
+            <i class="fab fa-pinterest text-sm"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- فاصل -->
+      <div class="mt-6 pt-4 border-t border-[#5b3d2e]/30 text-center text-[#F5E6D3]">
+        <div class="flex flex-wrap justify-center gap-3 text-xl opacity-70">
+          <a href="form.html" class="hover:text-[#D4AF37] transition-colors">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/scriptIndex.js"></script>
+  
+</body>
+</html>
